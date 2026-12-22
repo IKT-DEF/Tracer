@@ -1,0 +1,71 @@
+{
+    "name": "Tracer",
+    "target": "Target 1",
+    "toolchain": "Keil_C51",
+    "toolchainLocation": "C:\\Keil_v5\\C51",
+    "toolchainCfgFile": "c:\\Users\\15154\\.vscode\\extensions\\cl.eide-3.27.2\\res\\data\\models/8051.keil.model.json",
+    "buildMode": "normal|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 24,
+    "rootDir": "c:\\Users\\15154\\OneDrive\\Desktop\\Programming\\Code\\Embedded\\C51\\Project\\Tracer",
+    "dumpPath": "build\\Target 1",
+    "outDir": "build\\Target 1",
+    "incDirs": [
+        "../../../../../../../../../../Keil_v5/C51/INC/Atmel",
+        "../../../../../../../../../../Keil_v5/C51/INC"
+    ],
+    "libDirs": [],
+    "defines": [
+        "__UVISION_VERSION=526"
+    ],
+    "sourceList": [
+        "main.c"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 2,
+        "afterBuildTasks": [],
+        "asm-compiler": {},
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "optimization-level": "level-8",
+            "optimization-type": "SPEED",
+            "optimization": "8,SPEED"
+        },
+        "global": {
+            "ram-mode": "SMALL",
+            "rom-mode": "LARGE"
+        },
+        "linker": {
+            "misc-controls": "",
+            "output-format": "elf",
+            "remove-unused": true
+        }
+    },
+    "env": {
+        "workspaceFolder": "c:\\Users\\15154\\OneDrive\\Desktop\\Programming\\Code\\Embedded\\C51\\Project\\Tracer",
+        "workspaceFolderBasename": "Tracer",
+        "OutDir": "c:\\Users\\15154\\OneDrive\\Desktop\\Programming\\Code\\Embedded\\C51\\Project\\Tracer\\build\\Target 1",
+        "OutDirRoot": "build",
+        "OutDirBase": "build\\Target 1",
+        "ProjectName": "Tracer",
+        "ConfigName": "Target 1",
+        "ProjectRoot": "c:\\Users\\15154\\OneDrive\\Desktop\\Programming\\Code\\Embedded\\C51\\Project\\Tracer",
+        "ExecutableName": "c:\\Users\\15154\\OneDrive\\Desktop\\Programming\\Code\\Embedded\\C51\\Project\\Tracer\\build\\Target 1\\Tracer",
+        "ChipPackDir": "",
+        "ChipName": "STC89C52RC",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\15154\\.vscode\\extensions\\cl.eide-3.27.2\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\15154\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\15154\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "C:\\Keil_v5\\C51"
+    },
+    "sysPaths": []
+}

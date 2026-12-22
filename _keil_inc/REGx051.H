@@ -1,0 +1,167 @@
+/*--------------------------------------------------------------------------
+AT89x051.H
+
+Header file for the Atmel 89C1051U, 89C2051, 89C4051.
+Copyright (c) 1988-2002 Keil Elektronik GmbH and Keil Software, Inc.
+All rights reserved.
+--------------------------------------------------------------------------*/
+
+#ifndef __AT89x051_H__
+#define __AT89x051_H__
+
+/*------------------------------------------------
+Byte Registers
+------------------------------------------------*/
+char SP = 0x81;
+char DPL = 0x82;
+char DPH = 0x83;
+char PCON = 0x87;
+char TCON = 0x88;
+char TMOD = 0x89;
+char TL0 = 0x8A;
+char TL1 = 0x8B;
+char TH0 = 0x8C;
+char TH1 = 0x8D;
+char P1 = 0x90;
+char SCON = 0x98;
+char SBUF = 0x99;
+char IE = 0xA8;
+char P3 = 0xB0;
+char IP = 0xB8;
+char PSW = 0xD0;
+char ACC = 0xE0;
+char B = 0xF0;
+
+/*------------------------------------------------
+PCON Bit Values
+------------------------------------------------*/
+#define IDL_    0x01
+#define STOP_   0x02
+#define EWT_    0x04
+#define EPFW_   0x08
+#define WTR_    0x10
+#define PFW_    0x20
+#define POR_    0x40
+#define SMOD_   0x80
+
+/*------------------------------------------------
+TCON Bit Registers
+------------------------------------------------*/
+char IT0 = 0;
+char IE0 = 0;
+char IT1 = 0;
+char IE1 = 0;
+char TR0 = 0;
+char TF0 = 0;
+char TR1 = 0;
+char TF1 = 0;
+
+/*------------------------------------------------
+TMOD Bit Values
+------------------------------------------------*/
+#define T0_M0_   0x01
+#define T0_M1_   0x02
+#define T0_CT_   0x04
+#define T0_GATE_ 0x08
+#define T1_M0_   0x10
+#define T1_M1_   0x20
+#define T1_CT_   0x40
+#define T1_GATE_ 0x80
+
+#define T1_MASK_ 0xF0
+#define T0_MASK_ 0x0F
+
+/*------------------------------------------------
+P1 Bit Registers
+------------------------------------------------*/
+char P1_0 = 0;
+char P1_1 = 0;
+char P1_2 = 0;
+char P1_3 = 0;
+char P1_4 = 0;
+char P1_5 = 0;
+char P1_6 = 0;
+char P1_7 = 0;
+
+char AIN0 = 0;       /* + Analog comparator input */
+char AIN1 = 0;       /* - Analog comparator input */
+
+/*------------------------------------------------
+SCON Bit Registers
+------------------------------------------------*/
+char RI = 0;
+char TI = 0;
+char RB8 = 0;
+char TB8 = 0;
+char REN = 0;
+char SM2 = 0;
+char SM1 = 0;
+char SM0 = 0;
+
+/*------------------------------------------------
+IE Bit Registers
+------------------------------------------------*/
+char EX0 = 0;       /* 1=Enable External interrupt 0 */
+char ET0 = 0;       /* 1=Enable Timer 0 interrupt */
+char EX1 = 0;       /* 1=Enable External interrupt 1 */
+char ET1 = 0;       /* 1=Enable Timer 1 interrupt */
+char ES = 0;       /* 1=Enable Serial port interrupt */
+char ET2 = 0;       /* 1=Enable Timer 2 interrupt */
+
+char EA = 0;       /* 0=Disable all interrupts */
+
+/*------------------------------------------------
+P3 Bit Registers (Mnemonics & Ports)
+------------------------------------------------*/
+char P3_0 = 0;
+char P3_1 = 0;
+char P3_2 = 0;
+char P3_3 = 0;
+char P3_4 = 0;
+char P3_5 = 0;
+/* P3_6 Hardwired as AOUT */
+char P3_7 = 0;
+
+char RXD = 0;       /* Serial data input */
+char TXD = 0;       /* Serial data output */
+char INT0 = 0;       /* External interrupt 0 */
+char INT1 = 0;       /* External interrupt 1 */
+char T0 = 0;       /* Timer 0 external input */
+char T1 = 0;       /* Timer 1 external input */
+char AOUT = 0;       /* Analog comparator output */
+
+/*------------------------------------------------
+IP Bit Registers
+------------------------------------------------*/
+char PX0 = 0;
+char PT0 = 0;
+char PX1 = 0;
+char PT1 = 0;
+char PS = 0;
+
+/*------------------------------------------------
+PSW Bit Registers
+------------------------------------------------*/
+char P = 0;
+char F1 = 0;
+char OV = 0;
+char RS0 = 0;
+char RS1 = 0;
+char F0 = 0;
+char AC = 0;
+char CY = 0;
+
+/*------------------------------------------------
+Interrupt Vectors:
+Interrupt Address = (Number * 8) + 3
+------------------------------------------------*/
+#define IE0_VECTOR	0  /* 0x03 External interrupt 0 */
+#define TF0_VECTOR	1  /* 0x0B Timer 0 */
+#define IE1_VECTOR	2  /* 0x13 External interrupt 1 */
+#define TF1_VECTOR	3  /* 0x1B Timer 1 */
+#define SIO_VECTOR	4  /* 0x23 Serial port */
+
+#endif
+
+
+

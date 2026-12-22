@@ -1,0 +1,40 @@
+{
+    "configurations": [
+        {
+            "name": "Keil-C51",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Keil_v5/C51/INC/Atmel",
+                "C:/Keil_v5/C51/INC",
+                "C:/Keil_v5/C51/INC/**"
+            ],
+            "defines": [
+                "sfr=char",
+                "sfr16=int",
+                "sbit=char",
+                "bit=char",
+                "data=",
+                "code=",
+                "xdata=",
+                "idata=",
+                "pdata=",
+                "bdata=",
+                "small=",
+                "large=",
+                "compact=",
+                "far=",
+                "near=",
+                "huge=",
+                "reentrant=",
+                "_at_=",
+                "interrupt=",
+                "using="
+            ],
+            "cStandard": "c89",
+            "cppStandard": "c++98",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerPath": ""
+        }
+    ],
+    "version": 4
+}
