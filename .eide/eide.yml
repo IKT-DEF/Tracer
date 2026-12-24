@@ -10,7 +10,7 @@ virtualFolder:
   folders:
     - name: Source Group 1
       files:
-        - path: main.c
+            - path: main.c
       folders: []
 dependenceList: []
 outDir: build

@@ -1,7 +1,7 @@
 version: "4.1"
-name: "Tracer"
+name: Tracer
 type: C51
-deviceName: "STC89C52RC"
+deviceName: STC89C52RC
 packDir: null
 srcDirs: []
 virtualFolder:
@@ -10,7 +10,7 @@ virtualFolder:
   folders:
     - name: Source Group 1
       files:
-            - path: main.c
+        - path: main.c
       folders: []
 dependenceList: []
 outDir: build
@@ -21,7 +21,7 @@ targets:
     cppPreprocessAttrs:
       defineList: []
       incList:
-        - C:/Keil_v5/C51/INC/Atmel
+        - ../../../../../../../../../../Keil_v5/C51/INC/Atmel
       libList: []
     excludeList: []
     settings:
